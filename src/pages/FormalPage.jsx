@@ -52,7 +52,7 @@ export default function FormalPage({ unlockedLevel }) {
                 <h3 style={{ fontSize: '1rem', marginBottom: 12 }}>{item.topic}</h3>
                 <div style={{ display: 'grid', gap: 8 }}>
                   {item.pairs.map((p, pi) => (
-                    <div key={pi} style={{ display: 'flex', justifyContent: 'space-between', padding: '8px 0', borderBottom: '1px solid var(--bg-glass-border)' }}>
+                    <div key={pi} style={{ display: 'flex', flexWrap: 'wrap', gap: 8, justifyContent: 'space-between', padding: '8px 0', borderBottom: '1px solid var(--bg-glass-border)' }}>
                       <span className="hindi" style={{ fontWeight: 600 }}>{p.formal}</span>
                       <span style={{ color: 'var(--text-secondary)', fontSize: '0.9rem' }}>{p.meaning}</span>
                     </div>

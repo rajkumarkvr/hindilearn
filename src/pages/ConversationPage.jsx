@@ -63,7 +63,7 @@ export default function ConversationPage({ unlockedLevel, addXP }) {
           <p className="page-subtitle">{c.situation}</p>
         </div>
 
-        <div style={{ display: 'flex', gap: 8, marginBottom: 16 }}>
+        <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8, marginBottom: 16 }}>
           <button className="btn btn-primary btn-sm" onClick={() => { setRolePlay(true); setRoleIdx(0); }}>🎭 Role Play</button>
           <button className="btn btn-secondary btn-sm" onClick={() => setShowRoman(!showRoman)}>{showRoman ? '🔤 Hide' : '🔤 Show'} Romanization</button>
           <button className="btn btn-secondary btn-sm" onClick={() => c.dialogue.forEach(d => speak(d.hindi))}>🔊 Play All</button>

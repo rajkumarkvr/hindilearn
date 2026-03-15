@@ -33,25 +33,29 @@ function App() {
         levelName={levelNames[unlockedLevel]}
       />
 
+      {/* Mobile sidebar overlay */}
+      {sidebarOpen && <div className="sidebar-overlay" onClick={() => setSidebarOpen(false)} />}
+
       <div className="main-area">
         {/* Topbar */}
         <div className="topbar">
           <div className="topbar-left">
-            <button className="btn-sm" onClick={() => setSidebarOpen(!sidebarOpen)} style={{ display: 'none', fontSize: '1.4rem' }} id="menu-toggle">☰</button>
-            <span style={{ fontSize: '0.85rem', color: 'var(--text-muted)' }}>
-              Level {unlockedLevel} • {levelNames[unlockedLevel]}
+            <button className="menu-toggle" onClick={() => setSidebarOpen(!sidebarOpen)} id="menu-toggle">☰</button>
+            <span className="topbar-brand">HindiSetu</span>
+            <span className="topbar-level-text">
+              Lv.{unlockedLevel} • {levelNames[unlockedLevel]}
             </span>
           </div>
           <div className="topbar-right">
             <div className="topbar-stat">
               <span className="stat-icon">🔥</span>
               <span className="stat-value">{progress.streak}</span>
-              <span>streak</span>
+              <span className="stat-text">streak</span>
             </div>
             <div className="topbar-stat">
               <span className="stat-icon">⚡</span>
               <span className="stat-value">{progress.xp}</span>
-              <span>XP</span>
+              <span className="stat-text">XP</span>
             </div>
             <div className="topbar-stat">
               <span className="stat-icon">🏆</span>
